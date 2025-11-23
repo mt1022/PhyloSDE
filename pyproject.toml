@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "PhyloSDE"
 dynamic = ["version"]
 authors = [
-  { name="Your Name", email="your.email@example.com" },
+  { name="mt1022", email="mt1022@users.noreply.github.com" },
 ]
 description = "A Python package for PhyloSDE"
 readme = "README.md"
@@ -25,8 +25,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-"Homepage" = "https://github.com/yourusername/PhyloSDE"
-"Bug Tracker" = "https://github.com/yourusername/PhyloSDE/issues"
+"Homepage" = "https://github.com/mt1022/PhyloSDE"
+"Bug Tracker" = "https://github.com/mt1022/PhyloSDE/issues"
 
 [project.optional-dependencies]
 dev = [
@@ -34,6 +34,8 @@ dev = [
     "pytest-cov>=4.0",
     "ruff>=0.1.0",
     "mypy>=1.0",
+    "build",
+    "twine",
 ]
 
 [tool.setuptools.dynamic]
